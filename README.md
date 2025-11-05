@@ -1,4 +1,4 @@
-simple cli tool to rename your documents so they follow the standard naming scheme for the iccd864 cloud computing subject at escuela politécnica nacional
+simple cli tool to rename your documents so they follow the standard naming scheme for the iccd823 cloud computing subject at escuela politécnica nacional
 
 user guide:
 
